@@ -1,0 +1,13 @@
+<button (click)="tornaAlloStore()" class="btn-indietro">
+  ⬅️ Torna allo Store
+</button>
+
+@if (product) {
+  <div class="detail-card" style="border: 2px solid #cd853f; padding: 20px; border-radius: 8px; margin-top: 20px;">
+    <h2>{{ product?.name }}</h2>
+    <p>Prezzo: €{{ product?.price }}</p>
+  </div>
+} @else {
+  <p style="margin-top: 20px; color: red;">⚠️ Seleziona una birra dal menù sopra per vedere i dettagli!</p>
+}
+

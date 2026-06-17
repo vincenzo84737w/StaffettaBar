@@ -1,0 +1,21 @@
+<header class="navbar">
+  <span>{{ storeName }}</span>
+</header>
+
+<div class="app-container" style="display: flex; gap: 20px; padding: 20px;">
+  
+  <div style="flex: 2;">
+    <router-outlet></router-outlet>
+  </div>
+
+  <div style="flex: 1;">
+    <app-scontrino
+      [listaOrdine]="ordine"
+      [valuta]="currency"
+      (prodottoRimosso)="onRimuoviProdotto($event)"
+      (ordineSvuotato)="onSvuotaOrdine()">
+    </app-scontrino>
+  </div>
+
+</div>
+

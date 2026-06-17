@@ -1,0 +1,45 @@
+.ricerca-container {
+  width: 100%;
+  max-width: 600px; /* Evita che si allarghi troppo su schermi grandi */
+  margin: 0 auto 30px auto; /* Centrato, con 30px di spazio sotto */
+  padding: 0 15px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Lo stile dell'input di testo */
+.ricerca-container input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1.1rem;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #2c3e50; /* Testo scuro leggibile */
+  background-color: #ffffff;
+  
+  /* Bordo color ambra/legno che richiama la birra */
+  border: 2px solid #cd853f; 
+  border-radius: 30px; /* Bordi arrotondati per un look moderno */
+  
+  /* Transizione fluida per l'effetto focus */
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* Effetto quando l'utente clicca dentro la barra per scrivere */
+.ricerca-container input:focus {
+  outline: none; /* Rimuove il bordo blu di default dei browser */
+  border-color: #8b4513; /* Il bordo diventa color testa di moro (birra scura) */
+  background-color: #fffdf9; /* Sfondo leggermente ambrato */
+  
+  /* Un'ombra morbida che fa "sollevare" la barra */
+  box-shadow: 0 6px 12px rgba(205, 133, 63, 0.2);
+  transform: translateY(-1px); /* Piccolo movimento verso l'alto */
+}
+
+/* Stile per il testo d'aiuto (Placeholder) */
+.ricerca-container input::placeholder {
+  color: #a0a0a0;
+  font-style: italic;
+  font-size: 1rem;
+}

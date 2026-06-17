@@ -1,0 +1,52 @@
+/* Container principale centrato */
+.home-container {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Titolo in stile Pub / Birrificio */
+.home-title {
+  color: #8b4513; /* Testa di moro / Birra scura */
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+/* Descrizione leggibile e ariosa */
+.home-description {
+  font-size: 1.2rem;
+  color: #555555;
+  line-height: 1.6;
+}
+
+/* Distanziatore per il bottone */
+.button-wrapper {
+  margin-top: 40px;
+}
+
+/* Il bottone stile Oktoberfest */
+.btn-menu {
+  display: inline-block;
+  background-color: #cd853f; /* Color ambra / rame */
+  color: #ffffff;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Effetto al passaggio del mouse sul bottone */
+.btn-menu:hover {
+  background-color: #b87333; /* Si scurisce leggermente */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px); /* Piccolo scatto verso l'alto */
+}
+
+.btn-menu:active {
+  transform: translateY(0); /* Torna giù al click */
+}

@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial Black', 'Arial', sans-serif; /* Allineato al resto dello stile */
+  background-color: #f7f1e3; /* Il nostro color legno chiaro/malto */
+}
+
+/* La Navbar diventa una trave di legno della taverna */
+.navbar {
+  width: 100%;
+  background-color: #4a2711; /* Marrone scuro come i banconi dei pub */
+  color: #fffdf9;
+  padding: 1.2rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 4px solid #d4af37; /* Riga color Oro Birra */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.navbar span {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #d4af37; /* Scritta color Oro Birra per farla risaltare */
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5); /* Effetto intagliato nel legno */
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2rem;
+  justify-content: center;
+}
+.ordine-bar {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #c3002f;
+  color: white;
+  padding: 0.9rem 2rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.app-container {
+  display: flex;
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial Black', 'Arial', sans-serif; /* Font più rustico e deciso */
+  background-color: #f7f1e3; /* Colore legno chiaro/malto */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+app-product-list {
+  flex: 7;
+}
+
+app-scontrino {
+  flex: 3;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+@media (max-width: 900px) {
+  .app-container {
+    flex-direction: column;
+  }
+  app-scontrino {
+    position: static;
+  }
+}

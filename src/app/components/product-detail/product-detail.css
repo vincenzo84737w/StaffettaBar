@@ -1,0 +1,46 @@
+/* Il contenitore del pulsante per staccarlo dai bordi */
+.btn-indietro {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  
+  /* Colori stile Pub: Scuro di fondo e testo ambra/birra */
+  background-color: #2c1a04; /* Marrone scuro legno bruciato */
+  color: #ffb03b;            /* Giallo ambra intenso */
+  
+  /* Bordi e spaziatura */
+  padding: 12px 24px;
+  border: 2px solid #ffb03b;
+  border-radius: 30px;       /* Angoli molto arrotondati, moderno ma accogliente */
+  
+  /* Font e testo */
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase; /* Tutto in maiuscolo per dargli importanza */
+  letter-spacing: 1px;
+  
+  /* Animazione e cursore */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  margin-bottom: 25px;       /* Spazio prima della scheda della birra */
+}
+
+/* Quando l'utente passa il mouse sopra il pulsante (Effetto Insegna Neon) */
+.btn-indietro:hover {
+  background-color: #ffb03b; /* Inverte i colori: lo sfondo diventa ambra */
+  color: #2c1a04;            /* Il testo diventa scuro */
+  
+  /* Effetto di luce/glow dorato tipico delle birrerie */
+  box-shadow: 0 0 15px rgba(255, 176, 59, 0.6); 
+  
+  /* Sposta leggermente il pulsante verso l'alto per un effetto click dinamico */
+  transform: translateY(-2px);
+}
+
+/* Quando il pulsante viene effettivamente cliccato */
+.btn-indietro:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

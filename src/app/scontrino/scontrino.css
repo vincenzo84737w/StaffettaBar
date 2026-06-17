@@ -1,0 +1,140 @@
+.scontrino {
+  background-color: #ffffff;
+  color: #333333;
+  font-family: 'Courier New', Courier, monospace; 
+  max-width: 350px;
+  margin: 30px auto;
+  padding: 25px 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  position: relative;
+  border-top: 4px dashed #ff5722; 
+}
+
+
+.scontrino::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: linear-gradient(-45deg, transparent 5px, #ffffff 5px), 
+              linear-gradient(45deg, transparent 5px, #ffffff 5px);
+  background-size: 10px 15px;
+}
+
+
+.scontrino h2 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #222;
+  border-bottom: 2px dashed #cccccc;
+  padding-bottom: 10px;
+}
+
+
+.scontrino ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+
+.scontrino ul li {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 8px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px dotted #eeeeee;
+}
+
+
+.scontrino p {
+  text-align: center;
+  color: #777777;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+
+.scontrino h3 {
+  text-align: right;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-top: 2px dashed #333333;
+  margin-top: 15px;
+  padding-top: 15px;
+  color: #000000;
+}
+
+
+.scontrino::before {
+  content: "--- GRAZIE E ARRIVEDERCI! ---";
+  display: block;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #999999;
+  
+  /* Cambiamo il posizionamento da assoluto a relativo */
+  position: relative; 
+  margin-top: 40px;  /* <--- Questo spinge la scritta in basso distanziandola dai bottoni */
+  bottom: auto;      /* Resetta la vecchia posizione fissa */
+  left: 0;
+  width: 100%;
+}
+
+.prezzo-e-rimuovi {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.btn-rimuovi {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  padding: 2px 5px;
+  border-radius: 4px;
+  transition: transform 0.1s ease;
+}
+
+.btn-rimuovi:hover {
+  transform: scale(1.2);
+}
+
+
+.btn-svuota {
+  display: block;
+  margin: 15px auto 0 auto; 
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 6px 12px; 
+  cursor: pointer;
+  border-radius: 4px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  width: auto; 
+}
+
+.btn-svuota:hover {
+  background-color: #e64a19;
+  transform: scale(1.05); 
+}
+.grazie-text {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #999999;
+  margin-top: 30px; /* <--- Questo crea il distacco dal bottone sopra */
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}

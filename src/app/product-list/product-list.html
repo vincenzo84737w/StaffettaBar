@@ -1,0 +1,18 @@
+<div class="catalogo-container">
+  <h2>🍺 Il Menu dell'Oktoberfest 🥨</h2>
+
+  <app-barra-ricerca (testoCambiato)="onSearch($event)"></app-barra-ricerca>
+
+  <div class="griglia-prodotti">
+    @for (prod of products; track prod.name) {
+      <app-product-card 
+        [product]="prod" 
+        (visualizzaDettaglio)="navigaA($event)">
+        (prodottoAggiunto)="onAdd($event)"
+        (cambiaStato)="toggleStock($event)">
+      </app-product-card>
+    } @empty {
+      <p style="text-align: center; color: #7f8c8d;">La cantina è vuota! Il fustame sta arrivando...</p>
+    }
+  </div>
+</div>

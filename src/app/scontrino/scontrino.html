@@ -1,0 +1,22 @@
+<div class="scontrino">
+  <h2>🧾 Staffetta Bar</h2>
+
+  <ul>
+    @for (item of listaOrdine; track $index) {
+    <li>
+      <span class="nome-prodotto">{{ item.name }}</span>
+      <div class="prezzo-e-rimuovi">
+        <span>{{ item.price }} {{ valuta }}</span>
+        <button class="btn-rimuovi" (click)="prodottoRimosso.emit($index)">❌</button>
+      </div>
+    </li>
+    } @empty {
+    <p>Nessun ordine. Il bancone aspetta!</p>
+    }
+  </ul>
+
+  @if (listaOrdine.length > 0) {
+  <h3>TOTALE: {{ totaleOrdine }} {{ valuta }}</h3>
+  <button class="btn-svuota" (click)="ordineSvuotato.emit()">🗑️ Svuota tutto</button>
+  }
+</div>

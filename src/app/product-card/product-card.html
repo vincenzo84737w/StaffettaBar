@@ -1,0 +1,23 @@
+<div class="card" [class.fuori-servizio]="!product.inStock">
+  <img [src]="product.image" [alt]="product.name">
+
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.price }} €</p>
+
+  <div class="bottoni">
+    
+    <button [disabled]="!product.inStock" (click)="prodottoAggiunto.emit(product)">
+      {{ product.inStock ? '🛒 Ordina' : 'Esaurito' }}
+    </button>
+
+    <button class="btn-admin" (click)="cambiaStato.emit(product)">
+      {{ product.inStock ? '🍻 Svuota Fusto' : '⚡ Rifornisci' }}
+    </button>
+
+    <button (click)="vaiAlDettaglio()" class="btn-dettaglio">
+  Vedi Dettaglio 🔍
+</button>
+
+  </div>
+</div>
+
